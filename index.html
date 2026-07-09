@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>にゃんこ自己紹介</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #fff6e9 0%, #ffe9d6 50%, #ffe0e0 100%);
+    font-family: "Yu Gothic", "Hiragino Kaku Gothic ProN", "Meiryo", sans-serif;
+    color: #5a4632;
+  }
+  h1 {
+    text-align: center;
+    font-size: 2.4em;
+    color: #b5651d;
+    margin-bottom: 8px;
+    text-shadow: 1px 1px 0 #fff;
+  }
+  .subtitle {
+    text-align: center;
+    color: #a08060;
+    margin-bottom: 40px;
+    font-size: 1.05em;
+  }
+  .cats {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 32px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .card {
+    background: #fffdf8;
+    border-radius: 24px;
+    box-shadow: 0 8px 20px rgba(150, 100, 50, 0.18);
+    width: 420px;
+    padding: 24px;
+    border: 3px solid #ffd9a0;
+    position: relative;
+    overflow: hidden;
+  }
+  .card::before {
+    content: "🐾";
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    font-size: 1.6em;
+    opacity: 0.5;
+  }
+  .cat-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+  }
+  .cat-image svg {
+    width: 260px;
+    height: 260px;
+  }
+  .name {
+    text-align: center;
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #c06a2c;
+    margin: 8px 0 16px;
+  }
+  table.info {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.98em;
+  }
+  table.info th {
+    background: #ffe6c2;
+    color: #8a5a20;
+    text-align: left;
+    padding: 8px 10px;
+    width: 90px;
+    border-radius: 8px 0 0 8px;
+    vertical-align: top;
+  }
+  table.info td {
+    padding: 8px 10px;
+    background: #fff9f0;
+    border-radius: 0 8px 8px 0;
+    line-height: 1.5;
+  }
+  table.info tr { display: block; margin-bottom: 6px; }
+  table.info tr::after { content: ""; display: table; clear: both; }
+  table.info th, table.info td { display: block; }
+  @media (min-width: 400px) {
+    table.info tr { display: table-row; margin-bottom: 0; }
+    table.info th, table.info td { display: table-cell; }
+  }
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #b09070;
+    font-size: 0.85em;
+  }
+</style>
+</head>
+<body>
+
+  <h1>にゃんこ自己紹介</h1>
+  <p class="subtitle">〜 ふたりの個性豊かな猫たちです 〜</p>
+
+  <div class="cats">
+
+    <!-- ももた -->
+    <div class="card">
+      <div class="cat-image">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- たぬきしっぽ -->
+          <path d="M150 150 Q195 140 190 100 Q186 65 155 70 Q175 90 172 115 Q170 140 148 150 Z"
+                fill="#d99a4e" stroke="#8a5a20" stroke-width="2"/>
+          <path d="M165 90 Q178 92 178 105" stroke="#8a5a20" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M160 115 Q174 116 174 128" stroke="#8a5a20" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <!-- ぽっちゃりボディ -->
+          <ellipse cx="100" cy="150" rx="55" ry="38" fill="#e8b06a" stroke="#8a5a20" stroke-width="2"/>
+          <!-- しま模様 ボディ -->
+          <path d="M60 130 Q65 150 60 170" stroke="#a8702f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M140 130 Q135 150 140 170" stroke="#a8702f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <!-- 丸顔 -->
+          <circle cx="100" cy="95" r="52" fill="#eebb7d" stroke="#8a5a20" stroke-width="2"/>
+          <!-- ほっぺ ぽっちゃり -->
+          <circle cx="65" cy="105" r="16" fill="#f6cfa0" opacity="0.8"/>
+          <circle cx="135" cy="105" r="16" fill="#f6cfa0" opacity="0.8"/>
+          <!-- 耳 -->
+          <path d="M55 60 L40 20 L80 48 Z" fill="#e8b06a" stroke="#8a5a20" stroke-width="2"/>
+          <path d="M145 60 L160 20 L120 48 Z" fill="#e8b06a" stroke="#8a5a20" stroke-width="2"/>
+          <path d="M56 55 L48 30 L70 48 Z" fill="#f7d9ae"/>
+          <path d="M144 55 L152 30 L130 48 Z" fill="#f7d9ae"/>
+          <!-- トラ模様 -->
+          <path d="M75 55 Q80 45 85 55" stroke="#a8702f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M115 55 Q120 45 125 55" stroke="#a8702f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M62 75 Q70 70 78 75" stroke="#a8702f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M122 75 Q130 70 138 75" stroke="#a8702f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <!-- 目 -->
+          <ellipse cx="82" cy="95" rx="7" ry="9" fill="#4a3320"/>
+          <ellipse cx="118" cy="95" rx="7" ry="9" fill="#4a3320"/>
+          <circle cx="84" cy="92" r="2" fill="#fff"/>
+          <circle cx="120" cy="92" r="2" fill="#fff"/>
+          <!-- 鼻・口 -->
+          <path d="M96 108 L104 108 L100 114 Z" fill="#c07a4a"/>
+          <path d="M100 114 Q100 120 92 120" stroke="#8a5a20" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M100 114 Q100 120 108 120" stroke="#8a5a20" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- ひげ -->
+          <path d="M60 100 L30 96" stroke="#8a5a20" stroke-width="1.5"/>
+          <path d="M60 108 L30 110" stroke="#8a5a20" stroke-width="1.5"/>
+          <path d="M140 100 L170 96" stroke="#8a5a20" stroke-width="1.5"/>
+          <path d="M140 108 L170 110" stroke="#8a5a20" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="name">ももた</div>
+      <table class="info">
+        <tr><th>見た目</th><td>トラ猫・丸顔・ぽっちゃり体型・たぬきのようなふさふさしっぽ</td></tr>
+        <tr><th>性格</th><td>甘えん坊</td></tr>
+        <tr><th>特技</th><td>変な鳴き声を出すこと、ゲロ</td></tr>
+      </table>
+    </div>
+
+    <!-- りんたろう -->
+    <div class="card">
+      <div class="cat-image">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- 長いしっぽ -->
+          <path d="M150 155 Q200 145 198 90 Q197 60 180 55"
+                fill="none" stroke="#eeeeee" stroke-width="16" stroke-linecap="round"/>
+          <path d="M150 155 Q200 145 198 90 Q197 60 180 55"
+                fill="none" stroke="#2b2b2b" stroke-width="16" stroke-linecap="round"
+                stroke-dasharray="2 100" opacity="0"/>
+          <!-- 黒先端 -->
+          <path d="M182 57 Q195 62 197 90" fill="none" stroke="#2b2b2b" stroke-width="16" stroke-linecap="round" opacity="0.0"/>
+          <!-- 細身ボディ -->
+          <ellipse cx="100" cy="150" rx="46" ry="34" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+          <path d="M65 150 Q100 168 135 150 L135 168 Q100 182 65 168 Z" fill="#2b2b2b"/>
+          <!-- 顔 -->
+          <circle cx="100" cy="95" r="48" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+          <!-- 耳 -->
+          <path d="M58 62 L44 24 L82 50 Z" fill="#ffffff" stroke="#8a8a8a" stroke-width="2"/>
+          <path d="M142 62 L156 24 L118 50 Z" fill="#2b2b2b" stroke="#8a8a8a" stroke-width="2"/>
+          <path d="M60 57 L52 34 L72 50 Z" fill="#f2c9c9"/>
+          <path d="M140 57 L148 34 L128 50 Z" fill="#555"/>
+          <!-- 右目部分（向かって左）黒 -->
+          <path d="M55 78 Q70 62 92 74 Q90 92 70 96 Q55 92 55 78 Z" fill="#2b2b2b"/>
+          <!-- 左眉あたり（向かって右）黒 -->
+          <path d="M112 62 Q128 58 138 70 Q130 78 116 76 Q110 70 112 62 Z" fill="#2b2b2b"/>
+          <!-- 鼻の右側（向かって左側）黒 -->
+          <path d="M88 100 Q96 98 100 108 Q92 118 82 114 Q82 104 88 100 Z" fill="#2b2b2b"/>
+          <!-- 目 -->
+          <ellipse cx="78" cy="90" rx="7" ry="9" fill="#4a8a3a"/>
+          <ellipse cx="118" cy="90" rx="7" ry="9" fill="#4a8a3a"/>
+          <circle cx="80" cy="87" r="2" fill="#fff"/>
+          <circle cx="120" cy="87" r="2" fill="#fff"/>
+          <!-- 鼻・口 -->
+          <path d="M96 108 L104 108 L100 114 Z" fill="#d98a8a"/>
+          <path d="M100 114 Q100 120 92 120" stroke="#8a8a8a" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <path d="M100 114 Q100 120 108 120" stroke="#8a8a8a" stroke-width="2" fill="none" stroke-linecap="round"/>
+          <!-- ひげ -->
+          <path d="M58 100 L28 96" stroke="#a0a0a0" stroke-width="1.5"/>
+          <path d="M58 108 L28 110" stroke="#a0a0a0" stroke-width="1.5"/>
+          <path d="M142 100 L172 96" stroke="#a0a0a0" stroke-width="1.5"/>
+          <path d="M142 108 L172 110" stroke="#a0a0a0" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="name">りんたろう</div>
+      <table class="info">
+        <tr><th>見た目</th><td>白黒猫・右目部分と左目眉あたり、鼻の右側が黒色・細身・しっぽが長い</td></tr>
+        <tr><th>性格</th><td>たまに甘えん坊。抱っこは嫌い</td></tr>
+        <tr><th>特技</th><td>足すりすり、走り回ること、猫草への執着心</td></tr>
+      </table>
+    </div>
+
+  </div>
+
+  <footer>&copy; にゃんこ自己紹介ページ</footer>
+
+</body>
+</html>
